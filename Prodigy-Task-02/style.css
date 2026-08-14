@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #141e30, #243b55);
+
+    color: white;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+
+    padding: 20px;
+}
+
+.stopwatch-card {
+    background: rgba(255, 255, 255, 0.1);
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+
+    backdrop-filter: blur(10px);
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 16px;
+    margin-bottom: 35px;
+
+    opacity: 0.8;
+}
+
+#display {
+    font-size: 65px;
+
+    font-weight: bold;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 35px;
+
+    font-family: monospace;
+}
+
+.buttons {
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-bottom: 35px;
+}
+
+button {
+    border: none;
+
+    padding: 12px 22px;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+
+    opacity: 0.85;
+}
+
+#startBtn {
+    background: #22c55e;
+    color: white;
+}
+
+#pauseBtn {
+    background: #f59e0b;
+    color: white;
+}
+
+#lapBtn {
+    background: #3b82f6;
+    color: white;
+}
+
+#resetBtn {
+    background: #ef4444;
+    color: white;
+}
+
+.laps {
+    margin-top: 20px;
+
+    text-align: left;
+}
+
+.laps h2 {
+    text-align: center;
+
+    margin-bottom: 15px;
+
+    font-size: 24px;
+}
+
+#lapList {
+    list-style: none;
+
+    max-height: 200px;
+
+    overflow-y: auto;
+}
+
+#lapList li {
+    background: rgba(255, 255, 255, 0.1);
+
+    padding: 12px 15px;
+
+    margin-bottom: 8px;
+
+    border-radius: 6px;
+
+    display: flex;
+
+    justify-content: space-between;
+}
+
+.footer {
+    text-align: center;
+
+    margin-top: 20px;
+
+    font-size: 14px;
+
+    opacity: 0.7;
+}
+
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 15px;
+    }
+
+    .stopwatch-card {
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    #display {
+        font-size: 42px;
+
+        letter-spacing: 2px;
+    }
+
+    button {
+        padding: 10px 16px;
+
+        font-size: 14px;
+    }
+
+}
